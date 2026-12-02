@@ -6,7 +6,7 @@ O aplicativo permite registrar memórias de viagens com foto, localização geog
 
 ---
 
-## 🚀 Funcionalidades Implementadas
+## Funcionalidades Implementadas
 
 * **CRUD Completo com SQLite (`SQLiteOpenHelper`):**
 * **Câmera Nativa (`Intent` + `FileProvider`):** Captura de fotos diretamente pela câmera do dispositivo, salvamento em arquivo local seguro e exibição no `ImageView`.
