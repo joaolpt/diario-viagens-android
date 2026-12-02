@@ -1,4 +1,4 @@
-# ✈️ Meu Diário de Viagens
+# Meu Diário de Viagens
 
 Aplicativo Android desenvolvido em **Java** e **XML** como trabalho da disciplina de **Programação III** do curso de **Sistemas de Informação — UEMG Passos**.
 
@@ -16,7 +16,7 @@ O aplicativo permite registrar memórias de viagens com foto, localização geog
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## Tecnologias e Ferramentas
 
 * **Linguagem:** Java
 * **Interface:** XML (*Empty Views Activity*)
@@ -27,7 +27,7 @@ O aplicativo permite registrar memórias de viagens com foto, localização geog
 
 ---
 
-## 📂 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```text
 app/src/main/java/br/com/uemg/prog3/diarioviagens/
