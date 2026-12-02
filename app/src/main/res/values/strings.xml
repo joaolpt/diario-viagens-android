@@ -1,3 +1,14 @@
 <resources>
-    <string name="app_name">DiarioViagens</string>
+    <string name="app_name">Meu Diário de Viagens</string>
+    <string name="titulo_lista">Minhas Viagens</string>
+    <string name="btn_nova_viagem">+ Nova Viagem</string>
+    <string name="lista_vazia">Nenhuma viagem registrada ainda.\nToque em "+ Nova Viagem" para começar.</string>
+    <string name="hint_titulo">Local visitado (ex: Capitólio - MG)</string>
+    <string name="hint_data">Data (dd/MM/yyyy)</string>
+    <string name="hint_observacoes">Observações sobre a viagem</string>
+    <string name="btn_tirar_foto">Tirar Foto</string>
+    <string name="btn_capturar_gps">Capturar GPS</string>
+    <string name="gps_nao_capturado">Localização: não capturada</string>
+    <string name="btn_salvar">Salvar Viagem</string>
+    <string name="btn_excluir">Excluir Viagem</string>
 </resources>
